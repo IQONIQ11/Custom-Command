@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "custom-commands",
+  "version": "1.0.0",
+  "name": "Custom Commands",
+  "description": "Client-side Skyblock commands",
+  "authors": [
+    "Miles"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/custom-commands/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.customcommands.CustomCommandsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
